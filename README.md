@@ -2,6 +2,9 @@
 
 A local-first online safety learning game for children aged 9–13. Built with React, TypeScript, Vite and React Three Fiber.
 
+**Live app:** https://cyber-defenders-three.vercel.app  
+**Source:** https://github.com/ctfer1/cyber-defenders
+
 ## Run
 
 ```sh
